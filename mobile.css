@@ -1,0 +1,22 @@
+body{
+    background:#eef6ff;
+}
+
+.menu{
+    background:#dfeaff;
+    padding:16px;
+    width:100%;
+}
+
+.content{
+    padding:18px;
+    width:100%;
+}
+
+pre{
+    font-size:12px;
+}
+
+footer{
+    font-size:12px;
+}
